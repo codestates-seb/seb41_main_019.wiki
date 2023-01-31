@@ -1,1 +1,0 @@
-<a href="https://increaf.site/docs/index.html">Increaf API Page</a>
