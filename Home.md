@@ -4,12 +4,12 @@
 <p align="center">
 <img width="383" alt="스크린샷" src="https://user-images.githubusercontent.com/110888559/216014913-994978a3-7548-4ccf-a2c6-eb58f4a7be47.png"/>
 
-</p>
-</br>
-<h3 align="center"> 나보다 소중한 반려식물, 당신의 반려식물을 소개하고 매력적인 콘텐츠를 만들어보세요
-<br>반려식물판 소셜 미디어 플랫폼 - IncreaF
-</h3>
+<p align="center">
+나보다 소중한 반려식물, 당신의 반려식물을 소개하고 매력적인 콘텐츠를 만들어보세요
 <br>
+<span style="color:yellowgreen"> 반려식물판 소셜 미디어 플랫폼 - IncreaF </span>
+
+
 
 ## 📂Project Information
 
